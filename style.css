@@ -1891,3 +1891,24 @@ a.contact-link:focus-visible .contact-link__arrow { transform: translate(2px, -2
       linear-gradient(180deg, rgba(23,21,21,0.2) 0%, rgba(23,21,21,0) 16%, rgba(23,21,21,0) 82%, rgba(23,21,21,0.5) 100%);
   }
 }
+
+
+/* photo credit: a quiet caption under the portrait */
+.hero__portrait-credit {
+  margin: 1.1rem 0 0;
+  text-align: center;
+  font-family: 'Lora', Georgia, serif;
+  font-style: italic;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  color: rgba(243, 236, 225, 0.62);
+  text-shadow: 0 1px 8px rgba(23, 21, 21, 0.9);   /* stays readable over the 3D lines */
+  pointer-events: none;          /* never triggers the hover photo swap */
+  user-select: none;
+}
+.hero__portrait-credit span {
+  color: #D4AF37;
+}
+@media (max-width: 600px) {
+  .hero__portrait-credit { font-size: 0.75rem; margin-top: 0.9rem; }
+}
